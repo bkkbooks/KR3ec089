@@ -1,0 +1,24 @@
+canonical_identifier: bkk:krp/KR3ec089/jc/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 附錄髲發用少壯無病男女梳下亂髮溫水肥皂洗油垢極淨又用清水洗淨肥皂氣曬乾入罐火煅冷研用童便童男者良取便白如雪者用番藥有密伊辣從西洋來消瘀血治折傷之外殊少他用彼中有力者死皆殮以石函仍滿用諸香水液壅屍鐫年月於棺瘞之岡原上經久香液竄入形肉不朽夷人掘塚取其屍以為藥謂之密伊辣雖彼中常難得之物也近聞有海賈載一屍完全者來於肥之長崎蒙以白疊布木匱三重藏之甚謹謂此乃出七百年上其色黑光形體宛然猶如可認豈非香液養屍之力耶剔其肉摩之掌中潤軟燒之氣如乳香松脂之類陶九成輟耕錄所載木乃伊蓋此物也陶言願捨身濟世澡身啖蜜與今之所說有少不同陶亦依據傳聞未深究其實也又有出偽造者每歲番賈將來皆以人肉及馬牛肉熬焦和以諸木脂淚云唐陳藏器本草所收質汗即此類也其說曰質汗出西番煎檉乳松淚甘草地黃並熱血成之消惡血下血氣金瘡傷折瘀血內損並以酒消服之亦敷病處番人試法以小兒斷一足以藥納口中將足蹋之當時能走者良嗚呼殘傷人之肢體而定其藥之臧否可乎甚哉不仁也二物功用俱相似而未始有如兜水靈香可能起疫矣今世之人誤謂密伊辣可以拯危卻死往往服餌或用之虛羸之疴皆為害乎人亦有至死而不悟者縱此物有返魂延年之用豈以人啖人哉本經所列人身惟髲發一種而已後世方技之士至骨肉膽血咸稱為藥違道滅理莫此為甚今取人身中曾經醫方採用無害於義者附見於此因論及其可缺者如此
+  hash: sha256:86fbe224a8652f34ec6fcf6be2f0ef702c333e26c081d9429e0483311be78e75
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3ec089_jc_000-d9.h1s1}
+  - {type: 'tls:div-start', offset: 2, content: '', id: KR3ec089_jc_000-d9d2, level: 2, head_text: 髲發}
+  - {type: 'tls:head', offset: 2, content: '', id: KR3ec089_jc_000-d9.d2.h1s1}
+  - {type: 'tls:div-end', offset: 42, content: '', id: KR3ec089_jc_000-d9d2}
+  - {type: 'tls:div-start', offset: 42, content: '', id: KR3ec089_jc_000-d9d3, level: 2, head_text: 童便}
+  - {type: 'tls:head', offset: 42, content: '', id: KR3ec089_jc_000-d9.d3.h1s1}
+  - {type: 'tls:div-end', offset: 543, content: '', id: KR3ec089_jc_000-d9d3}
+metadata:
+  title: 炮炙全書
+  edition:
+    short: jc
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ec089.xml
+hash: sha256:e62903bbaab41194368bbc132cd78d54b767233019458d8800e36bad20016af1
